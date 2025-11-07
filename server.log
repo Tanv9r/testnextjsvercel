@@ -1,0 +1,231 @@
+  ▲ Next.js 14.2.15
+  - Local:        http://localhost:3001
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 1312ms (550 modules)
+ GET / 200 in 1548ms
+ ✓ Compiled in 275ms (270 modules)
+ GET / 200 in 55ms
+ ✓ Compiled /favicon.ico in 396ms (311 modules)
+ GET /favicon.ico 200 in 538ms
+ GET / 200 in 113ms
+ GET /favicon.ico 200 in 12ms
+ GET / 200 in 59ms
+ GET /favicon.ico 200 in 9ms
+ ○ Compiling /categories ...
+ ✓ Compiled /categories in 1328ms (1016 modules)
+ ⨯ Internal error: Error: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+digest: "860157367"
+ ✓ Compiled /tags in 348ms (1020 modules)
+ ⨯ Internal error: Error: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+digest: "860157367"
+ ✓ Compiled /_not-found in 302ms (1023 modules)
+ GET /about 404 in 119ms
+ ⨯ Internal error: Error: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+digest: "860157367"
+ GET / 200 in 46ms
+ GET /contact 404 in 39ms
+ GET / 200 in 43ms
+ ✓ Compiled in 799ms (537 modules)
+ ✓ Compiled in 381ms (537 modules)
+ ✓ Compiled in 210ms (271 modules)
+ ✓ Compiled in 149ms (271 modules)
+ ✓ Compiled in 134ms (271 modules)
+ ✓ Compiled /about in 213ms (539 modules)
+ HEAD /about 200 in 331ms
+ ✓ Compiled /contact in 347ms (555 modules)
+ HEAD /contact 200 in 430ms
+ ○ Compiling /categories ...
+ ✓ Compiled /categories in 604ms (739 modules)
+ ⨯ Internal error: Error: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+digest: "860157367"
+ ⨯ Internal error: Error: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+digest: "860157367"
+ HEAD /categories 500 in 1262ms
+ ✓ Compiled in 298ms (580 modules)
+ ✓ Compiled in 235ms (278 modules)
+ ✓ Compiled in 170ms (278 modules)
+ ✓ Compiled in 230ms (278 modules)
+ ✓ Compiled in 209ms (278 modules)
+ HEAD /categories 200 in 80ms
+ ✓ Compiled /tags in 98ms (306 modules)
+ HEAD /tags 200 in 161ms
+ ✓ Compiled /category/[slug] in 333ms (579 modules)
+ HEAD /category/technology 200 in 758ms
+ GET / 200 in 44ms
+ ✓ Compiled /favicon.ico in 184ms (346 modules)
+ GET /favicon.ico 200 in 287ms
+ ✓ Compiled in 605ms (569 modules)
+ ✓ Compiled in 176ms (278 modules)
+ ✓ Compiled in 299ms (555 modules)
+ ✓ Compiled in 164ms (278 modules)
+ ✓ Compiled in 302ms (555 modules)
+ ✓ Compiled in 113ms (278 modules)
+ ✓ Compiled in 357ms (555 modules)
+ ✓ Compiled in 148ms (278 modules)
+ ✓ Compiled in 344ms (555 modules)
+ ✓ Compiled in 480ms (569 modules)
+ ✓ Compiled in 195ms (278 modules)
+ ✓ Compiled in 261ms (569 modules)
+ ✓ Compiled in 123ms (278 modules)
+ ✓ Compiled in 370ms (555 modules)
+ ✓ Compiled in 167ms (278 modules)
+ ✓ Compiled in 278ms (555 modules)
+ GET /categories 200 in 73ms
+ ✓ Compiled /favicon.ico in 190ms (322 modules)
+ GET /favicon.ico 200 in 309ms
+ ✓ Compiled /category/[slug] in 396ms (331 modules)
+ GET /category/business 200 in 654ms
+ GET / 200 in 67ms
+ GET /category/technology 200 in 64ms
+ GET / 200 in 51ms
+ ✓ Compiled in 1404ms (1053 modules)
+ GET / 200 in 167ms
+ ✓ Compiled /favicon.ico in 447ms (804 modules)
+ GET /favicon.ico 200 in 713ms
+ GET /category/technology 200 in 535ms
+ ✓ Compiled /tags in 281ms (808 modules)
+ ○ Compiling /tag/[slug] ...
+ ✓ Compiled /tag/[slug] in 681ms (1105 modules)
+ ○ Compiling /search ...
+ ✓ Compiled /search in 7.4s (1821 modules)
+ ✓ Compiled in 640ms (550 modules)
+ ○ Compiling /api/search ...
+ ✓ Compiled /api/search in 739ms (1300 modules)
+Search error: ClientError: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (webpack-internal:///(rsc)/./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  response: {
+    body: {
+      message: 'Dataset "production" not found for project ID "dummy-project-id"',
+      statusCode: 404,
+      error: 'Dataset not found'
+    },
+    url: 'https://dummy-project-id.api.sanity.io/v2024-01-01/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+%28title+match+%22*tech*%22+%7C%7C+excerpt+match+%22*tech*%22+%7C%7C+content+match+%22*tech*%22%29%5D+%7C+order%28publishedAt+desc%29+%5B0...50%5D+%7B%0A++++++%0A++_id%2C%0A++title%2C%0A++slug%2C%0A++excerpt%2C%0A++content%2C%0A++mainImage%2C%0A++publishedAt%2C%0A++author-%3E%7B%0A++++name%2C%0A++++image%0A++%7D%2C%0A++categories%5B%5D-%3E%7B%0A++++_id%2C%0A++++title%2C%0A++++slug%0A++%7D%2C%0A++tags%5B%5D-%3E%7B%0A++++_id%2C%0A++++title%2C%0A++++slug%0A++%7D%2C%0A++readingTime%0A%0A++++%7D&returnQuery=false',
+    method: 'GET',
+    headers: [Object: null prototype] {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '127',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Wed, 05 Nov 2025 21:39:25 GMT',
+      'ratelimit-limit': '500',
+      'ratelimit-remaining': '499',
+      'ratelimit-reset': '1',
+      'sanity-gateway': 'k8s-gcp-as-s1-prod-ing-01',
+      'strict-transport-security': 'max-age=63072000; includeSubDomains; preload',
+      vary: 'origin',
+      via: '1.1 google',
+      'x-ratelimit-limit-second': '500',
+      'x-ratelimit-remaining-second': '499',
+      xkey: 'project-dummy-project-id, project-dummy-project-id-production'
+    },
+    statusCode: 404,
+    statusMessage: 'Not Found'
+  },
+  statusCode: 404,
+  responseBody: '{\n' +
+    '  "message": "Dataset \\"production\\" not found for project ID \\"dummy-project-id\\"",\n' +
+    '  "statusCode": 404,\n' +
+    '  "error": "Dataset not found"\n' +
+    '}',
+  details: undefined
+}
+ GET /api/search?q=tech 500 in 1542ms
+Search error: ClientError: Dataset not found - Dataset "production" not found for project ID "dummy-project-id"
+    at onResponse (webpack-internal:///(rsc)/./node_modules/@sanity/client/dist/index.browser.js:234:13)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:751)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:968)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/_chunks-es/createRequester.js:6:1077)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:2787)
+    at c.onreadystatechange (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:2990)
+    at eval (webpack-internal:///(rsc)/./node_modules/get-it/dist/index.react-server.js:9:1586)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  response: {
+    body: {
+      message: 'Dataset "production" not found for project ID "dummy-project-id"',
+      statusCode: 404,
+      error: 'Dataset not found'
+    },
+    url: 'https://dummy-project-id.api.sanity.io/v2024-01-01/data/query/production?query=*%5B_type+%3D%3D+%22post%22+%26%26+%28title+match+%22*tech*%22+%7C%7C+excerpt+match+%22*tech*%22+%7C%7C+content+match+%22*tech*%22%29%5D+%7C+order%28publishedAt+desc%29+%5B0...50%5D+%7B%0A++++++%0A++_id%2C%0A++title%2C%0A++slug%2C%0A++excerpt%2C%0A++content%2C%0A++mainImage%2C%0A++publishedAt%2C%0A++author-%3E%7B%0A++++name%2C%0A++++image%0A++%7D%2C%0A++categories%5B%5D-%3E%7B%0A++++_id%2C%0A++++title%2C%0A++++slug%0A++%7D%2C%0A++tags%5B%5D-%3E%7B%0A++++_id%2C%0A++++title%2C%0A++++slug%0A++%7D%2C%0A++readingTime%0A%0A++++%7D&returnQuery=false',
+    method: 'GET',
+    headers: [Object: null prototype] {
+      'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+      'content-length': '127',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Wed, 05 Nov 2025 21:39:25 GMT',
+      'ratelimit-limit': '500',
+      'ratelimit-remaining': '498',
+      'ratelimit-reset': '1',
+      'sanity-gateway': 'k8s-gcp-as-s1-prod-ing-01',
+      'strict-transport-security': 'max-age=63072000; includeSubDomains; preload',
+      vary: 'origin',
+      via: '1.1 google',
+      'x-ratelimit-limit-second': '500',
+      'x-ratelimit-remaining-second': '498',
+      xkey: 'project-dummy-project-id, project-dummy-project-id-production'
+    },
+    statusCode: 404,
+    statusMessage: 'Not Found'
+  },
+  statusCode: 404,
+  responseBody: '{\n' +
+    '  "message": "Dataset \\"production\\" not found for project ID \\"dummy-project-id\\"",\n' +
+    '  "statusCode": 404,\n' +
+    '  "error": "Dataset not found"\n' +
+    '}',
+  details: undefined
+}
+ GET /api/search?q=tech 500 in 104ms
+ GET / 200 in 83ms
+ ✓ Compiled /favicon.ico in 261ms (1302 modules)
+ GET /favicon.ico 200 in 322ms
+^C
